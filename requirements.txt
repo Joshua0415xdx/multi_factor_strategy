@@ -1,0 +1,18 @@
+# 沪深300多因子选股策略 - 依赖包
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.5.0
+seaborn>=0.12.0
+scipy>=1.9.0
+scikit-learn>=1.1.0
+tushare>=1.2.89
+akshare>=1.10.0
+yfinance>=0.2.0
+statsmodels>=0.13.0
+backtrader>=1.9.76
+PyPortfolioOpt>=1.5.0
+alphalens-reloaded>=0.4.0
+empyrical>=0.5.5
+joblib>=1.2.0
+tqdm>=4.64.0
+openpyxl>=3.0.10
